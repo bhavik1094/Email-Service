@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EmailService.Api</name>
+    </assembly>
+    <members>
+        <member name="T:EmailService.Api.Controllers.EmailController">
+            <summary>
+            Controller for handling email-related operations.
+            </summary>
+        </member>
+        <member name="M:EmailService.Api.Controllers.EmailController.#ctor(EmailService.Services.Interfaces.IServiceManager)">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Api.Controllers.EmailController"/> class.
+            </summary>
+            <param name="service">The service manager instance.</param>
+        </member>
+        <member name="M:EmailService.Api.Controllers.EmailController.SendEmail(EmailService.Domain.Model.EmailRequest,System.Threading.CancellationToken)">
+            <summary>
+            Queues an email to be sent.
+            </summary>
+            <param name="request">The email request containing the email details.</param>
+            <param name="ct">The cancellation token.</param>
+            <returns>An <see cref="T:Microsoft.AspNetCore.Mvc.IActionResult"/> indicating the result of the operation.</returns>
+        </member>
+        <member name="T:EmailService.Api.Extensions.ServiceCollectionExtensions">
+            <summary>
+            Provides extension methods for IServiceCollection to add dependencies for the Email Service.
+            </summary>
+        </member>
+        <member name="M:EmailService.Api.Extensions.ServiceCollectionExtensions.AddEmailDependencies(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Adds the required dependencies for the Email Service to the service collection.
+            </summary>
+            <param name="services">The service collection to which dependencies will be added.</param>
+            <param name="config">The application configuration.</param>
+            <returns>The updated service collection.</returns>
+        </member>
+    </members>
+</doc>

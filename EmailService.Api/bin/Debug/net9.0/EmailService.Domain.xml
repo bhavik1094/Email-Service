@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EmailService.Domain</name>
+    </assembly>
+    <members>
+        <member name="T:EmailService.Domain.Model.EmailLog">
+            <summary>
+            Represents a log entry for an email, including the recipient email address, status, and the time it was sent.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailLog.Email">
+            <summary>
+            Gets or sets the email address of the recipient.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailLog.Status">
+            <summary>
+            Gets or sets the status of the email (e.g., Sent, Failed).
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailLog.SentAt">
+            <summary>
+            Gets or sets the date and time when the email was sent.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.EmailOutbox">
+            <summary>
+            Represents an email message in the outbox, including its metadata, content, and status.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Id">
+            <summary>
+            Gets or sets the unique identifier for the email outbox entry.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.MessageId">
+            <summary>
+            Gets or sets the unique identifier for the email message.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.To">
+            <summary>
+            Gets or sets the recipient email address.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Subject">
+            <summary>
+            Gets or sets the subject of the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.HtmlBody">
+            <summary>
+            Gets or sets the HTML body content of the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.TextBody">
+            <summary>
+            Gets or sets the plain text body content of the email, if available.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.From">
+            <summary>
+            Gets or sets the sender email address, if specified.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Headers">
+            <summary>
+            Gets or sets the collection of headers associated with the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Status">
+            <summary>
+            Gets or sets the current status of the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Attempt">
+            <summary>
+            Gets or sets the number of attempts made to send the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.CreatedAt">
+            <summary>
+            Gets or sets the timestamp when the email outbox entry was created.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.LastTriedAt">
+            <summary>
+            Gets or sets the timestamp of the last attempt to send the email, if any.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.Provider">
+            <summary>
+            Gets or sets the name of the email provider used to send the email, if specified.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.ProviderMessageId">
+            <summary>
+            Gets or sets the unique identifier assigned to the email by the provider, if available.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailOutbox.FailureReason">
+            <summary>
+            Gets or sets the reason for failure, if the email failed to send.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.EmailQueued">
+            <summary>
+            Represents an email that has been queued for processing.
+            </summary>
+        </member>
+        <member name="M:EmailService.Domain.Model.EmailQueued.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Domain.Model.EmailQueued"/> class.
+            </summary>
+        </member>
+        <member name="M:EmailService.Domain.Model.EmailQueued.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Domain.Model.EmailQueued"/> class with the specified message ID.
+            </summary>
+            <param name="messageId">The unique identifier for the queued email message.</param>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailQueued.MessageId">
+            <summary>
+            Gets or sets the unique identifier for the queued email message.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.EmailRequest">
+            <summary>
+            Represents an email request with details such as recipient, subject, body, and optional headers.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.To">
+            <summary>
+            Gets or sets the recipient email address.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.Subject">
+            <summary>
+            Gets or sets the subject of the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.HtmlBody">
+            <summary>
+            Gets or sets the HTML body content of the email.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.From">
+            <summary>
+            Gets or sets the sender email address. This is optional.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.TextBody">
+            <summary>
+            Gets or sets the plain text body content of the email. This is optional.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.Headers">
+            <summary>
+            Gets or sets additional headers for the email. This is optional.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.EmailRequest.MessageId">
+            <summary>
+            Gets or sets the unique message identifier. This is optional.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.EmailStatus">
+            <summary>
+            Represents the status of an email in the system.
+            </summary>
+        </member>
+        <member name="F:EmailService.Domain.Model.EmailStatus.Queued">
+            <summary>
+            The email is queued and waiting to be sent.
+            </summary>
+        </member>
+        <member name="F:EmailService.Domain.Model.EmailStatus.Retrying">
+            <summary>
+            The email is being retried after a failed attempt.
+            </summary>
+        </member>
+        <member name="F:EmailService.Domain.Model.EmailStatus.Sent">
+            <summary>
+            The email has been successfully sent.
+            </summary>
+        </member>
+        <member name="F:EmailService.Domain.Model.EmailStatus.Failed">
+            <summary>
+            The email failed to send.
+            </summary>
+        </member>
+        <member name="F:EmailService.Domain.Model.EmailStatus.DeadLettered">
+            <summary>
+            The email has been moved to the dead letter queue.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.ProviderResult">
+            <summary>
+            Represents the result of an operation performed by an email provider.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.ProviderResult.Success">
+            <summary>
+            Gets or sets a value indicating whether the operation was successful.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.ProviderResult.IsTransient">
+            <summary>
+            Gets or sets a value indicating whether the error is transient and can be retried.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.ProviderResult.ProviderMessageId">
+            <summary>
+            Gets or sets the message ID provided by the email provider, if available.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.ProviderResult.Error">
+            <summary>
+            Gets or sets the error message, if the operation failed.
+            </summary>
+        </member>
+        <member name="T:EmailService.Domain.Model.RetryOptions">
+            <summary>
+            Represents the retry options for an operation, including the maximum number of attempts
+            and the interval between retries.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.RetryOptions.MaxAttempts">
+            <summary>
+            Gets or sets the maximum number of retry attempts.
+            </summary>
+        </member>
+        <member name="P:EmailService.Domain.Model.RetryOptions.RetryIntervalSeconds">
+            <summary>
+            Gets or sets the interval, in seconds, between retry attempts.
+            </summary>
+        </member>
+    </members>
+</doc>

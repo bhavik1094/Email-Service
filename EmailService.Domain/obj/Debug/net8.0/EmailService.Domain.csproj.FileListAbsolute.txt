@@ -1,0 +1,11 @@
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\bin\Debug\net8.0\EmailService.Domain.deps.json
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\bin\Debug\net8.0\EmailService.Domain.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\bin\Debug\net8.0\EmailService.Domain.pdb
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.AssemblyInfoInputs.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.AssemblyInfo.cs
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\refint\EmailService.Domain.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\EmailService.Domain.pdb
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Domain\obj\Debug\net8.0\ref\EmailService.Domain.dll

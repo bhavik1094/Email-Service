@@ -1,0 +1,15 @@
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\bin\Debug\net8.0\EmailService.Repository.deps.json
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\bin\Debug\net8.0\EmailService.Repository.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\bin\Debug\net8.0\EmailService.Repository.pdb
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\bin\Debug\net8.0\EmailService.Domain.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\bin\Debug\net8.0\EmailService.Domain.pdb
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.csproj.AssemblyReference.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.AssemblyInfoInputs.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.AssemblyInfo.cs
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.csproj.CoreCompileInputs.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailSer.86E69FA7.Up2Date
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\refint\EmailService.Repository.dll
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\EmailService.Repository.pdb
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Repository\obj\Debug\net8.0\ref\EmailService.Repository.dll

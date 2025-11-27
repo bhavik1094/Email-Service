@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailService.Api", "EmailService.Api\EmailService.Api.csproj", "{B605DE71-3E36-46E8-9104-7D1CDAF428AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailService.Domain", "EmailService.Domain\EmailService.Domain.csproj", "{1257F742-D0EC-4811-AC49-1A7FD33F7203}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailService.Repository", "EmailService.Repository\EmailService.Repository.csproj", "{B0403C68-FB80-41A9-AD9D-AB21FD8148DD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{AD6853AF-3C60-42EE-AC7E-6CFEC23809E1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{4A645CEF-A87B-4C81-9CB6-9CC6F8C498CB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{97AEC802-E2A0-41E8-B5ED-9F3402F74FDD}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{ECDC03D6-D7A6-445E-98E1-70A948C8680F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailService.Services", "EmailService.Services\EmailService.Services.csproj", "{332926AC-AB5A-4328-9FAC-7DE19C6378C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailService.Tests", "EmailService.Tests\EmailService.Tests.csproj", "{27F003E7-AF6E-44A0-AEB5-1EB269E07386}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B605DE71-3E36-46E8-9104-7D1CDAF428AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B605DE71-3E36-46E8-9104-7D1CDAF428AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B605DE71-3E36-46E8-9104-7D1CDAF428AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B605DE71-3E36-46E8-9104-7D1CDAF428AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1257F742-D0EC-4811-AC49-1A7FD33F7203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1257F742-D0EC-4811-AC49-1A7FD33F7203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1257F742-D0EC-4811-AC49-1A7FD33F7203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1257F742-D0EC-4811-AC49-1A7FD33F7203}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0403C68-FB80-41A9-AD9D-AB21FD8148DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0403C68-FB80-41A9-AD9D-AB21FD8148DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0403C68-FB80-41A9-AD9D-AB21FD8148DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0403C68-FB80-41A9-AD9D-AB21FD8148DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{332926AC-AB5A-4328-9FAC-7DE19C6378C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{332926AC-AB5A-4328-9FAC-7DE19C6378C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{332926AC-AB5A-4328-9FAC-7DE19C6378C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{332926AC-AB5A-4328-9FAC-7DE19C6378C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27F003E7-AF6E-44A0-AEB5-1EB269E07386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27F003E7-AF6E-44A0-AEB5-1EB269E07386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27F003E7-AF6E-44A0-AEB5-1EB269E07386}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27F003E7-AF6E-44A0-AEB5-1EB269E07386}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B605DE71-3E36-46E8-9104-7D1CDAF428AA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1257F742-D0EC-4811-AC49-1A7FD33F7203} = {AD6853AF-3C60-42EE-AC7E-6CFEC23809E1}
+		{B0403C68-FB80-41A9-AD9D-AB21FD8148DD} = {4A645CEF-A87B-4C81-9CB6-9CC6F8C498CB}
+		{332926AC-AB5A-4328-9FAC-7DE19C6378C4} = {4A645CEF-A87B-4C81-9CB6-9CC6F8C498CB}
+		{27F003E7-AF6E-44A0-AEB5-1EB269E07386} = {ECDC03D6-D7A6-445E-98E1-70A948C8680F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C4159F1-34FE-4536-BDDB-564A1073147F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,148 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EmailService.Repository</name>
+    </assembly>
+    <members>
+        <member name="T:EmailService.Repository.Repositories.EmailLogRepository">
+            <summary>
+            Repository for handling operations related to email logs.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailLogRepository.SaveLogAsync(EmailService.Domain.Model.EmailLog)">
+            <summary>
+            Saves the email log asynchronously.
+            </summary>
+            <param name="log">The email log to save.</param>
+            <returns>A task that represents the asynchronous save operation.</returns>
+        </member>
+        <member name="T:EmailService.Repository.Repositories.EmailRepository">
+            <summary>
+            Repository for managing email outbox operations in the database.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailRepository.#ctor(MongoDB.Driver.IMongoDatabase)">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Repository.Repositories.EmailRepository"/> class.
+            </summary>
+            <param name="database">The MongoDB database instance.</param>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailRepository.CreateAsync(EmailService.Domain.Model.EmailOutbox,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new email outbox entry in the database.
+            </summary>
+            <param name="email">The email outbox entry to create.</param>
+            <param name="ct">The cancellation token.</param>
+            <returns>The created email outbox entry.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailRepository.GetByMessageIdAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves an email outbox entry by its message ID.
+            </summary>
+            <param name="messageId">The message ID of the email.</param>
+            <param name="ct">The cancellation token.</param>
+            <returns>The email outbox entry if found; otherwise, null.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailRepository.UpdateAsync(EmailService.Domain.Model.EmailOutbox,System.Threading.CancellationToken)">
+            <summary>
+            Updates an existing email outbox entry in the database.
+            </summary>
+            <param name="email">The email outbox entry to update.</param>
+            <param name="ct">The cancellation token.</param>
+            <returns>A task representing the asynchronous operation.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Repositories.EmailRepository.GetPendingEmailsAsync(System.Threading.CancellationToken)">
+            <summary>
+            Retrieves a list of pending emails from the database.
+            </summary>
+            <param name="ct">The cancellation token.</param>
+            <returns>A list of pending email outbox entries.</returns>
+        </member>
+        <member name="T:EmailService.Repository.Interfaces.IEmailLogRepository">
+            <summary>
+            Represents a repository for managing email logs.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.Interfaces.IEmailLogRepository.SaveLogAsync(EmailService.Domain.Model.EmailLog)">
+            <summary>
+            Saves the specified email log asynchronously.
+            </summary>
+            <param name="log">The email log to save.</param>
+            <returns>A task that represents the asynchronous operation.</returns>
+        </member>
+        <member name="T:EmailService.Repository.Interfaces.IEmailRepository">
+            <summary>
+            Defines the contract for the email repository to manage email outbox operations.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.Interfaces.IEmailRepository.CreateAsync(EmailService.Domain.Model.EmailOutbox,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new email record in the outbox.
+            </summary>
+            <param name="email">The email to be added to the outbox.</param>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>The created email outbox record.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Interfaces.IEmailRepository.GetByMessageIdAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves an email record from the outbox by its message ID.
+            </summary>
+            <param name="messageId">The unique message ID of the email.</param>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>The email outbox record if found; otherwise, null.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Interfaces.IEmailRepository.UpdateAsync(EmailService.Domain.Model.EmailOutbox,System.Threading.CancellationToken)">
+            <summary>
+            Updates an existing email record in the outbox.
+            </summary>
+            <param name="email">The email record to update.</param>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>A task that represents the asynchronous operation.</returns>
+        </member>
+        <member name="M:EmailService.Repository.Interfaces.IEmailRepository.GetPendingEmailsAsync(System.Threading.CancellationToken)">
+            <summary>
+            Retrieves a list of pending emails from the outbox.
+            </summary>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>A list of pending email outbox records.</returns>
+        </member>
+        <member name="T:EmailService.Repository.Interfaces.IRepositoryManager">
+            <summary>
+            Provides access to repository interfaces for managing email-related data.
+            </summary>
+        </member>
+        <member name="P:EmailService.Repository.Interfaces.IRepositoryManager.EmailRepository">
+            <summary>
+            Gets the repository for managing email-related operations.
+            </summary>
+        </member>
+        <member name="T:EmailService.Repository.MongoDbConfig">
+            <summary>
+            Provides extension methods for configuring MongoDB services.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.MongoDbConfig.AddMongoDatabase(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Adds the MongoDB database to the service collection.
+            </summary>
+            <param name="services">The service collection to which the MongoDB database will be added.</param>
+            <param name="configuration">The application configuration containing MongoDB settings.</param>
+            <returns>The updated service collection.</returns>
+        </member>
+        <member name="T:EmailService.Repository.RepositoryManager">
+            <summary>
+            Provides access to repository interfaces for managing email-related data.
+            </summary>
+        </member>
+        <member name="M:EmailService.Repository.RepositoryManager.#ctor(EmailService.Repository.Interfaces.IEmailRepository)">
+            <summary>
+            Provides access to repository interfaces for managing email-related data.
+            </summary>
+        </member>
+        <member name="P:EmailService.Repository.RepositoryManager.EmailRepository">
+            <summary>
+            Gets the email repository instance.
+            </summary>
+        </member>
+    </members>
+</doc>

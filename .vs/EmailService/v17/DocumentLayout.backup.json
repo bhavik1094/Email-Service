@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B605DE71-3E36-46E8-9104-7D1CDAF428AA}|EmailService.Api\\EmailService.Api.csproj|c:\\users\\bhavikpatel\\onedrive - valcz (india) private limited\\projects\\email service\\emailservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B605DE71-3E36-46E8-9104-7D1CDAF428AA}|EmailService.Api\\EmailService.Api.csproj|solutionrelative:emailservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{332926AC-AB5A-4328-9FAC-7DE19C6378C4}|EmailService.Services\\EmailService.Services.csproj|c:\\users\\bhavikpatel\\onedrive - valcz (india) private limited\\projects\\email service\\emailservice.services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{332926AC-AB5A-4328-9FAC-7DE19C6378C4}|EmailService.Services\\EmailService.Services.csproj|solutionrelative:emailservice.services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "EmailService.Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.cs",
+              "RelativeToolTip": "EmailService.Services\\EmailService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:51:30.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "EmailService.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Api\\appsettings.json",
+              "RelativeToolTip": "EmailService.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T06:49:27.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

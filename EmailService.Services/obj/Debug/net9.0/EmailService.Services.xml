@@ -1,0 +1,163 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EmailService.Services</name>
+    </assembly>
+    <members>
+        <member name="T:EmailService.Services.Services.EmailSenderService">
+            <summary>
+            Service responsible for sending emails.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.Services.EmailSenderService.SendAsync(EmailService.Domain.Model.EmailRequest)">
+            <summary>
+            Sends an email asynchronously based on the provided request.
+            </summary>
+            <param name="request">The email request containing details such as recipient, subject, and body.</param>
+            <returns>A task that represents the asynchronous operation. The task result contains a boolean indicating whether the email was sent successfully.</returns>
+        </member>
+        <member name="T:EmailService.Services.Services.EmailService">
+            <summary>
+            Provides services for managing and processing emails.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.Services.EmailService.#ctor(EmailService.Repository.Interfaces.IEmailRepository,MassTransit.IPublishEndpoint)">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Services.Services.EmailService"/> class.
+            </summary>
+            <param name="repository">The repository for managing email data.</param>
+            <param name="publishEndpoint">The endpoint for publishing messages to RabbitMQ.</param>
+        </member>
+        <member name="M:EmailService.Services.Services.EmailService.QueueEmailAsync(EmailService.Domain.Model.EmailRequest,System.Threading.CancellationToken)">
+            <summary>
+            Queues an email by storing it in MongoDB and publishing a RabbitMQ message.
+            </summary>
+            <param name="request">The email request containing email details.</param>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>The message ID of the queued email.</returns>
+        </member>
+        <member name="M:EmailService.Services.Services.EmailService.GetByMessageIdAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves the email record by its message ID.
+            </summary>
+            <param name="messageId">The unique identifier of the email message.</param>
+            <param name="ct">The cancellation token to cancel the operation.</param>
+            <returns>The email record if found; otherwise, null.</returns>
+        </member>
+        <member name="T:EmailService.Services.Interfaces.IEmailSenderService">
+            <summary>
+            Defines the contract for an email sender service.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.Interfaces.IEmailSenderService.SendAsync(EmailService.Domain.Model.EmailRequest)">
+            <summary>
+            Sends an email asynchronously based on the provided email request.
+            </summary>
+            <param name="request">The email request containing details such as recipient, subject, and body.</param>
+            <returns>A task that represents the asynchronous operation. The task result contains a boolean indicating whether the email was sent successfully.</returns>
+        </member>
+        <member name="T:EmailService.Services.Interfaces.IEmailService">
+            <summary>
+            Defines the contract for email-related operations.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.Interfaces.IEmailService.QueueEmailAsync(EmailService.Domain.Model.EmailRequest,System.Threading.CancellationToken)">
+            <summary>
+            Queues an email for sending asynchronously.
+            </summary>
+            <param name="request">The email request containing details such as recipient, subject, and body.</param>
+            <param name="ct">A cancellation token to observe while waiting for the task to complete.</param>
+            <returns>A task that represents the asynchronous operation. The task result contains the unique identifier of the queued email.</returns>
+        </member>
+        <member name="M:EmailService.Services.Interfaces.IEmailService.GetByMessageIdAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves an email from the outbox by its message ID asynchronously.
+            </summary>
+            <param name="messageId">The unique identifier of the email message.</param>
+            <param name="ct">A cancellation token to observe while waiting for the task to complete.</param>
+            <returns>A task that represents the asynchronous operation. The task result contains the email outbox entry if found; otherwise, null.</returns>
+        </member>
+        <member name="T:EmailService.Services.Interfaces.IRabbitMqConsumerService">
+            <summary>
+            Defines the contract for the RabbitMQ consumer service.
+            </summary>
+        </member>
+        <member name="T:EmailService.Services.Interfaces.IRabbitMqPublisherService">
+            <summary>
+            Defines the contract for a RabbitMQ publisher service.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.Interfaces.IRabbitMqPublisherService.PublishAsync(EmailService.Domain.Model.EmailQueued,System.Threading.CancellationToken)">
+            <summary>
+            Publishes an email message to RabbitMQ.
+            </summary>
+            <param name="message">The email message to be published.</param>
+            <param name="ct">The cancellation token to observe while waiting for the task to complete.</param>
+            <returns>A task that represents the asynchronous operation.</returns>
+        </member>
+        <member name="T:EmailService.Services.Interfaces.IServiceManager">
+            <summary>
+            Provides access to various services in the application.
+            </summary>
+        </member>
+        <member name="P:EmailService.Services.Interfaces.IServiceManager.EmailService">
+            <summary>
+            Gets the email service for managing email-related operations.
+            </summary>
+        </member>
+        <member name="T:EmailService.Services.RabbitMqPublisherService">
+            <summary>
+            Service responsible for publishing messages to RabbitMQ using MassTransit.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.RabbitMqPublisherService.#ctor(MassTransit.IPublishEndpoint)">
+            <summary>
+            Initializes a new instance of the <see cref="T:EmailService.Services.RabbitMqPublisherService"/> class.
+            </summary>
+            <param name="publisher">The publish endpoint used to send messages to RabbitMQ.</param>
+        </member>
+        <member name="M:EmailService.Services.RabbitMqPublisherService.PublishAsync(EmailService.Domain.Model.EmailQueued,System.Threading.CancellationToken)">
+            <summary>
+            Publishes a message to RabbitMQ.
+            </summary>
+            <param name="message">The message to be published.</param>
+            <param name="ct">A cancellation token to observe while waiting for the task to complete.</param>
+            <returns>A task that represents the asynchronous operation.</returns>
+        </member>
+        <member name="T:EmailService.Services.ServiceManager">
+            <summary>
+            Provides access to various services in the application.
+            </summary>
+        </member>
+        <member name="M:EmailService.Services.ServiceManager.#ctor(EmailService.Services.Interfaces.IEmailService)">
+            <summary>
+            Provides access to various services in the application.
+            </summary>
+        </member>
+        <member name="P:EmailService.Services.ServiceManager.EmailService">
+            <summary>
+            Gets the email service instance.
+            </summary>
+        </member>
+        <member name="T:RabbitMqConsumerService">
+            <summary>
+            Service responsible for consuming RabbitMQ messages and processing email sending.
+            </summary>
+        </member>
+        <member name="M:RabbitMqConsumerService.#ctor(EmailService.Repository.Interfaces.IEmailRepository,Microsoft.Extensions.Logging.ILogger{RabbitMqConsumerService},Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            Initializes a new instance of the <see cref="T:RabbitMqConsumerService"/> class.
+            </summary>
+            <param name="repository">The email repository.</param>
+            <param name="logger">The logger instance.</param>
+            <param name="config">The configuration instance.</param>
+        </member>
+        <member name="M:RabbitMqConsumerService.Consume(MassTransit.ConsumeContext{EmailService.Domain.Model.EmailQueued})">
+            <summary>
+            Consumes a RabbitMQ message and processes the email sending.
+            </summary>
+            <param name="context">The consume context containing the message.</param>
+            <returns>A task representing the asynchronous operation.</returns>
+        </member>
+    </members>
+</doc>

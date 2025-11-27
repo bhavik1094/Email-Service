@@ -1,0 +1,257 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.Services.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj",
+        "projectName": "EmailService.Domain",
+        "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj",
+        "packagesPath": "C:\\Users\\BhavikPatel\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BhavikPatel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/nilant/_packaging/nilant/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "DatabaseService": {
+              "target": "Package",
+              "version": "[1.0.10, )"
+            },
+            "StyleCop.Analyzers": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.2.0-beta.507, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\EmailService.Repository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\EmailService.Repository.csproj",
+        "projectName": "EmailService.Repository",
+        "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\EmailService.Repository.csproj",
+        "packagesPath": "C:\\Users\\BhavikPatel\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BhavikPatel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/nilant/_packaging/nilant/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj": {
+                "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "DatabaseService": {
+              "target": "Package",
+              "version": "[1.0.10, )"
+            },
+            "StyleCop.Analyzers": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.2.0-beta.507, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.Services.csproj",
+        "projectName": "EmailService.Services",
+        "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\EmailService.Services.csproj",
+        "packagesPath": "C:\\Users\\BhavikPatel\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BhavikPatel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/nilant/_packaging/nilant/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj": {
+                "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Domain\\EmailService.Domain.csproj"
+              },
+              "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\EmailService.Repository.csproj": {
+                "projectPath": "C:\\Users\\BhavikPatel\\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\\Projects\\Email Service\\EmailService.Repository\\EmailService.Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "allWarningsAsErrors": true,
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "DatabaseService": {
+              "target": "Package",
+              "version": "[1.0.10, )"
+            },
+            "MassTransit": {
+              "target": "Package",
+              "version": "[8.5.5, )"
+            },
+            "StyleCop.Analyzers": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.2.0-beta.507, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

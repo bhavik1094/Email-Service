@@ -1,0 +1,3 @@
+﻿<Project>
+	<Import Project="..\Development.Standards\Directory.Build.props" Condition="Exists('..\Development.Standards\Directory.Build.props')" />
+</Project>

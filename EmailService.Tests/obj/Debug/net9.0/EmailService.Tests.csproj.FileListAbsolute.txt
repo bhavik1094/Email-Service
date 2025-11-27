@@ -1,0 +1,5 @@
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Tests\obj\Debug\net9.0\EmailService.Tests.csproj.AssemblyReference.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Tests\obj\Debug\net9.0\EmailService.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Tests\obj\Debug\net9.0\EmailService.Tests.AssemblyInfoInputs.cache
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Tests\obj\Debug\net9.0\EmailService.Tests.AssemblyInfo.cs
+C:\Users\BhavikPatel\OneDrive - VALCZ (INDIA) PRIVATE LIMITED\Projects\Email Service\Solution1\EmailService.Tests\obj\Debug\net9.0\EmailService.Tests.csproj.CoreCompileInputs.cache
